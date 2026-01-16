@@ -1,0 +1,13 @@
+* {
+ padding: 0;
+ margin: 0;
+ font-family: cursive;
+}
+
+body {
+    background-color: #002aff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
